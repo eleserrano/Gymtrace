@@ -6,7 +6,42 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7C1215E9309F5B7800BC8B05 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C1215E8309F5B7800BC8B05 /* WidgetKit.framework */; };
+		7C1215EB309F5B7800BC8B05 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C1215EA309F5B7800BC8B05 /* SwiftUI.framework */; };
+		7C1215FC309F5B7900BC8B05 /* GymtraceWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7C1215E6309F5B7800BC8B05 /* GymtraceWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7C3E0F3C3094CC0F00526D4E /* Gymtrace Watch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 7C3E0F3B3094CC0F00526D4E /* Gymtrace Watch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		7C1215FA309F5B7900BC8B05 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C85E63D308B830B00AE17D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C1215E5309F5B7800BC8B05;
+			remoteInfo = GymtraceWidgetsExtension;
+		};
+		7C3E0F3D3094CC0F00526D4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C85E63D308B830B00AE17D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C3E0F3A3094CC0F00526D4E;
+			remoteInfo = "Gymtrace Watch Watch App";
+		};
+		7C3E0F4E3094CC1000526D4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C85E63D308B830B00AE17D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C3E0F3A3094CC0F00526D4E;
+			remoteInfo = "Gymtrace Watch Watch App";
+		};
+		7C3E0F583094CC1000526D4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C85E63D308B830B00AE17D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C3E0F3A3094CC0F00526D4E;
+			remoteInfo = "Gymtrace Watch Watch App";
+		};
 		7C85E656308B830B00AE17D7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 7C85E63D308B830B00AE17D7 /* Project object */;
@@ -23,13 +58,77 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		7C1215FD309F5B7900BC8B05 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7C1215FC309F5B7900BC8B05 /* GymtraceWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F613094CC1000526D4E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				7C3E0F3C3094CC0F00526D4E /* Gymtrace Watch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		7C1215E6309F5B7800BC8B05 /* GymtraceWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GymtraceWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C1215E8309F5B7800BC8B05 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		7C1215EA309F5B7800BC8B05 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		7C3E0F3B3094CC0F00526D4E /* Gymtrace Watch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Gymtrace Watch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C3E0F4D3094CC1000526D4E /* Gymtrace Watch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Gymtrace Watch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C3E0F573094CC1000526D4E /* Gymtrace Watch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Gymtrace Watch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C85E645308B830B00AE17D7 /* Gymtrace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gymtrace.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C85E655308B830B00AE17D7 /* GymtraceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GymtraceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C85E65F308B830B00AE17D7 /* GymtraceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GymtraceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7C121600309F5B7900BC8B05 /* Exceptions for "GymtraceWidgets" folder in "GymtraceWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7C1215E5309F5B7800BC8B05 /* GymtraceWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		7C1215EC309F5B7800BC8B05 /* GymtraceWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7C121600309F5B7900BC8B05 /* Exceptions for "GymtraceWidgets" folder in "GymtraceWidgetsExtension" target */,
+			);
+			path = GymtraceWidgets;
+			sourceTree = "<group>";
+		};
+		7C3E0F3F3094CC0F00526D4E /* Gymtrace Watch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gymtrace Watch Watch App";
+			sourceTree = "<group>";
+		};
+		7C3E0F503094CC1000526D4E /* Gymtrace Watch Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gymtrace Watch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		7C3E0F5A3094CC1000526D4E /* Gymtrace Watch Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gymtrace Watch Watch AppUITests";
+			sourceTree = "<group>";
+		};
 		7C85E647308B830B00AE17D7 /* Gymtrace */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Gymtrace;
@@ -48,6 +147,36 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		7C1215E3309F5B7800BC8B05 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C1215EB309F5B7800BC8B05 /* SwiftUI.framework in Frameworks */,
+				7C1215E9309F5B7800BC8B05 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F383094CC0F00526D4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F4A3094CC1000526D4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F543094CC1000526D4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7C85E642308B830B00AE17D7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -72,12 +201,26 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		7C1215E7309F5B7800BC8B05 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C1215E8309F5B7800BC8B05 /* WidgetKit.framework */,
+				7C1215EA309F5B7800BC8B05 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		7C85E63C308B830B00AE17D7 = {
 			isa = PBXGroup;
 			children = (
 				7C85E647308B830B00AE17D7 /* Gymtrace */,
 				7C85E658308B830B00AE17D7 /* GymtraceTests */,
 				7C85E662308B830B00AE17D7 /* GymtraceUITests */,
+				7C3E0F3F3094CC0F00526D4E /* Gymtrace Watch Watch App */,
+				7C3E0F503094CC1000526D4E /* Gymtrace Watch Watch AppTests */,
+				7C3E0F5A3094CC1000526D4E /* Gymtrace Watch Watch AppUITests */,
+				7C1215EC309F5B7800BC8B05 /* GymtraceWidgets */,
+				7C1215E7309F5B7800BC8B05 /* Frameworks */,
 				7C85E646308B830B00AE17D7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +231,10 @@
 				7C85E645308B830B00AE17D7 /* Gymtrace.app */,
 				7C85E655308B830B00AE17D7 /* GymtraceTests.xctest */,
 				7C85E65F308B830B00AE17D7 /* GymtraceUITests.xctest */,
+				7C3E0F3B3094CC0F00526D4E /* Gymtrace Watch Watch App.app */,
+				7C3E0F4D3094CC1000526D4E /* Gymtrace Watch Watch AppTests.xctest */,
+				7C3E0F573094CC1000526D4E /* Gymtrace Watch Watch AppUITests.xctest */,
+				7C1215E6309F5B7800BC8B05 /* GymtraceWidgetsExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,6 +242,96 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		7C1215E5309F5B7800BC8B05 /* GymtraceWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C121601309F5B7900BC8B05 /* Build configuration list for PBXNativeTarget "GymtraceWidgetsExtension" */;
+			buildPhases = (
+				7C1215E2309F5B7800BC8B05 /* Sources */,
+				7C1215E3309F5B7800BC8B05 /* Frameworks */,
+				7C1215E4309F5B7800BC8B05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7C1215EC309F5B7800BC8B05 /* GymtraceWidgets */,
+			);
+			name = GymtraceWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = GymtraceWidgetsExtension;
+			productReference = 7C1215E6309F5B7800BC8B05 /* GymtraceWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7C3E0F3A3094CC0F00526D4E /* Gymtrace Watch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C3E0F683094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch App" */;
+			buildPhases = (
+				7C3E0F373094CC0F00526D4E /* Sources */,
+				7C3E0F383094CC0F00526D4E /* Frameworks */,
+				7C3E0F393094CC0F00526D4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7C3E0F3F3094CC0F00526D4E /* Gymtrace Watch Watch App */,
+			);
+			name = "Gymtrace Watch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "Gymtrace Watch Watch App";
+			productReference = 7C3E0F3B3094CC0F00526D4E /* Gymtrace Watch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7C3E0F4C3094CC1000526D4E /* Gymtrace Watch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C3E0F6A3094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch AppTests" */;
+			buildPhases = (
+				7C3E0F493094CC1000526D4E /* Sources */,
+				7C3E0F4A3094CC1000526D4E /* Frameworks */,
+				7C3E0F4B3094CC1000526D4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C3E0F4F3094CC1000526D4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7C3E0F503094CC1000526D4E /* Gymtrace Watch Watch AppTests */,
+			);
+			name = "Gymtrace Watch Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Gymtrace Watch Watch AppTests";
+			productReference = 7C3E0F4D3094CC1000526D4E /* Gymtrace Watch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7C3E0F563094CC1000526D4E /* Gymtrace Watch Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C3E0F6B3094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch AppUITests" */;
+			buildPhases = (
+				7C3E0F533094CC1000526D4E /* Sources */,
+				7C3E0F543094CC1000526D4E /* Frameworks */,
+				7C3E0F553094CC1000526D4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C3E0F593094CC1000526D4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7C3E0F5A3094CC1000526D4E /* Gymtrace Watch Watch AppUITests */,
+			);
+			name = "Gymtrace Watch Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Gymtrace Watch Watch AppUITests";
+			productReference = 7C3E0F573094CC1000526D4E /* Gymtrace Watch Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		7C85E644308B830B00AE17D7 /* Gymtrace */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7C85E669308B830B00AE17D7 /* Build configuration list for PBXNativeTarget "Gymtrace" */;
@@ -102,10 +339,14 @@
 				7C85E641308B830B00AE17D7 /* Sources */,
 				7C85E642308B830B00AE17D7 /* Frameworks */,
 				7C85E643308B830B00AE17D7 /* Resources */,
+				7C3E0F613094CC1000526D4E /* Embed Watch Content */,
+				7C1215FD309F5B7900BC8B05 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				7C3E0F3E3094CC0F00526D4E /* PBXTargetDependency */,
+				7C1215FB309F5B7900BC8B05 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				7C85E647308B830B00AE17D7 /* Gymtrace */,
@@ -170,9 +411,23 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1620;
+				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
+					7C1215E5309F5B7800BC8B05 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					7C3E0F3A3094CC0F00526D4E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					7C3E0F4C3094CC1000526D4E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 7C3E0F3A3094CC0F00526D4E;
+					};
+					7C3E0F563094CC1000526D4E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 7C3E0F3A3094CC0F00526D4E;
+					};
 					7C85E644308B830B00AE17D7 = {
 						CreatedOnToolsVersion = 16.2;
 					};
@@ -187,10 +442,10 @@
 				};
 			};
 			buildConfigurationList = 7C85E640308B830B00AE17D7 /* Build configuration list for PBXProject "Gymtrace" */;
-			developmentRegion = en;
+			developmentRegion = es;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
+				es,
 				Base,
 			);
 			mainGroup = 7C85E63C308B830B00AE17D7;
@@ -203,11 +458,43 @@
 				7C85E644308B830B00AE17D7 /* Gymtrace */,
 				7C85E654308B830B00AE17D7 /* GymtraceTests */,
 				7C85E65E308B830B00AE17D7 /* GymtraceUITests */,
+				7C3E0F3A3094CC0F00526D4E /* Gymtrace Watch Watch App */,
+				7C3E0F4C3094CC1000526D4E /* Gymtrace Watch Watch AppTests */,
+				7C3E0F563094CC1000526D4E /* Gymtrace Watch Watch AppUITests */,
+				7C1215E5309F5B7800BC8B05 /* GymtraceWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		7C1215E4309F5B7800BC8B05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F393094CC0F00526D4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F4B3094CC1000526D4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F553094CC1000526D4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7C85E643308B830B00AE17D7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,6 +519,34 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		7C1215E2309F5B7800BC8B05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F373094CC0F00526D4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F493094CC1000526D4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C3E0F533094CC1000526D4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7C85E641308B830B00AE17D7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -256,6 +571,26 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		7C1215FB309F5B7900BC8B05 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C1215E5309F5B7800BC8B05 /* GymtraceWidgetsExtension */;
+			targetProxy = 7C1215FA309F5B7900BC8B05 /* PBXContainerItemProxy */;
+		};
+		7C3E0F3E3094CC0F00526D4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C3E0F3A3094CC0F00526D4E /* Gymtrace Watch Watch App */;
+			targetProxy = 7C3E0F3D3094CC0F00526D4E /* PBXContainerItemProxy */;
+		};
+		7C3E0F4F3094CC1000526D4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C3E0F3A3094CC0F00526D4E /* Gymtrace Watch Watch App */;
+			targetProxy = 7C3E0F4E3094CC1000526D4E /* PBXContainerItemProxy */;
+		};
+		7C3E0F593094CC1000526D4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C3E0F3A3094CC0F00526D4E /* Gymtrace Watch Watch App */;
+			targetProxy = 7C3E0F583094CC1000526D4E /* PBXContainerItemProxy */;
+		};
 		7C85E657308B830B00AE17D7 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 7C85E644308B830B00AE17D7 /* Gymtrace */;
@@ -269,6 +604,206 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		7C1215FE309F5B7900BC8B05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GymtraceWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GymtraceWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ElenaSerrano.Gymtrace.GymtraceWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7C1215FF309F5B7900BC8B05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GymtraceWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GymtraceWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ElenaSerrano.Gymtrace.GymtraceWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7C3E0F623094CC1000526D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Gymtrace Watch Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GymTrace;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.ElenaSerrano.Gymtrace;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ElenaSerrano.Gymtrace.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		7C3E0F633094CC1000526D4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Gymtrace Watch Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GymTrace;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.ElenaSerrano.Gymtrace;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ElenaSerrano.Gymtrace.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		7C3E0F643094CC1000526D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ElenaSerrano.Gymtrace-Watch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gymtrace Watch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gymtrace Watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		7C3E0F653094CC1000526D4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ElenaSerrano.Gymtrace-Watch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gymtrace Watch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gymtrace Watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		7C3E0F663094CC1000526D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ElenaSerrano.Gymtrace-Watch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Gymtrace Watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		7C3E0F673094CC1000526D4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4UD6HPPAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ElenaSerrano.Gymtrace-Watch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Gymtrace Watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 		7C85E667308B830B00AE17D7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -399,11 +934,14 @@
 				DEVELOPMENT_TEAM = H4UD6HPPAA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Para guardar en Fotos el resumen de tus entrenos.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -428,11 +966,14 @@
 				DEVELOPMENT_TEAM = H4UD6HPPAA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Para guardar en Fotos el resumen de tus entrenos.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -521,6 +1062,42 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		7C121601309F5B7900BC8B05 /* Build configuration list for PBXNativeTarget "GymtraceWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C1215FE309F5B7900BC8B05 /* Debug */,
+				7C1215FF309F5B7900BC8B05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C3E0F683094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C3E0F623094CC1000526D4E /* Debug */,
+				7C3E0F633094CC1000526D4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C3E0F6A3094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C3E0F643094CC1000526D4E /* Debug */,
+				7C3E0F653094CC1000526D4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C3E0F6B3094CC1000526D4E /* Build configuration list for PBXNativeTarget "Gymtrace Watch Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C3E0F663094CC1000526D4E /* Debug */,
+				7C3E0F673094CC1000526D4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		7C85E640308B830B00AE17D7 /* Build configuration list for PBXProject "Gymtrace" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "GymTrace-icono-claro.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "GymTrace-icono-D-mancuerna-oscuro.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
